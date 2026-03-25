@@ -3,13 +3,13 @@
 # Overview
 This project presents an end-to-end data analytics solution to analyze UPI transactions and detect fraud patterns. Using Python, SQL, and Power BI, the dashboard provides insights into transaction performance, risk levels, and suspicious activity, enabling data-driven decision-making.
 
-# Dashboard Preview
+# Dashboard Preview  
 
 ### Executive Overview  
-![Overview](screenshots/overview.png)
+<img width="1312" height="784" alt="Executive Overview" src="screenshots/overview.png" />
 
 ### Fraud Intelligence  
-![Fraud](screenshots/fraud_page.png)
+<img width="1312" height="784" alt="Fraud Intelligence" src="screenshots/fraud_page.png" />
 
 # Problem Statement
 With the rapid growth of digital payments through UPI, the risk of fraudulent transactions has increased significantly. Financial platforms need a way to:
