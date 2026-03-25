@@ -37,6 +37,26 @@ The solution combines:
 - Handled missing and inconsistent values
 - Standardized formats for analysis.
 
+# Sample Analysis  
+
+# SQL Query Example  
+```sql
+SELECT city, COUNT(*) AS fraud_cases
+FROM transactions
+WHERE risk_level = 'High'
+GROUP BY city
+ORDER BY fraud_cases DESC;
+```
+
+# Python Logic (Fraud Score Simulation)
+```
+df['fraud_score'] = (
+    (df['amount'] > 5000)*2 +
+    (df['hour'] >= 22)*1 +
+    (df['transaction_frequency'] > 3)*2
+)
+```
+
 # 2. Data Analysis (SQL)
 - Calculated key metrics like success rate and failure rate
 - Identified high-risk transactions based on patterns
