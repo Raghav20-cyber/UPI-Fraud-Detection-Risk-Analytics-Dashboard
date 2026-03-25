@@ -6,10 +6,10 @@ This project presents an end-to-end data analytics solution to analyze UPI trans
 # Dashboard Preview  
 
 ### Executive Overview  
-<img width="1312" height="784" alt="Executive Overview" src="screenshots/overview.png" />
+<img width="1312" height="784" alt= "Overview" src="screenshots/Overview.png" />
 
 ### Fraud Intelligence  
-<img width="1312" height="784" alt="Fraud Intelligence" src="screenshots/fraud_page.png" />
+<img width="1312" height="784" alt="Fraud_analysis" src="screenshots/Fraud_analysis.png" />
 
 # Problem Statement
 With the rapid growth of digital payments through UPI, the risk of fraudulent transactions has increased significantly. Financial platforms need a way to:
