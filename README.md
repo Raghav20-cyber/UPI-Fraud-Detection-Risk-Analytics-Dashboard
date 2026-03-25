@@ -11,6 +11,12 @@ This project presents an end-to-end data analytics solution to analyze UPI trans
 ### Fraud Intelligence  
 <img width="1312" height="784" alt="Fraud Intelligence" src="Screenshots/Fraud_analysis.png" />
 
+# Project Highlights
+- End-to-end analytics solution using Python, SQL, and Power BI  
+- Designed fraud detection logic based on transaction patterns  
+- Identified high-risk transactions using time, amount, and location  
+- Delivered actionable business recommendations  
+
 # Problem Statement
 With the rapid growth of digital payments through UPI, the risk of fraudulent transactions has increased significantly. Financial platforms need a way to:
 - Monitor transaction success and failure rates
